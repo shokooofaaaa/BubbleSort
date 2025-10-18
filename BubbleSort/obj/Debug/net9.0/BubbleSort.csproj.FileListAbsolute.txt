@@ -1,0 +1,14 @@
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\bin\Debug\net9.0\BubbleSort.exe
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\bin\Debug\net9.0\BubbleSort.deps.json
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\bin\Debug\net9.0\BubbleSort.runtimeconfig.json
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\bin\Debug\net9.0\BubbleSort.dll
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\bin\Debug\net9.0\BubbleSort.pdb
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.AssemblyInfoInputs.cache
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.AssemblyInfo.cs
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.csproj.CoreCompileInputs.cache
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.dll
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\refint\BubbleSort.dll
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.pdb
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\BubbleSort.genruntimeconfig.cache
+D:\c#\cs intership\Bubble sort\BubbleSort\BubbleSort\obj\Debug\net9.0\ref\BubbleSort.dll
